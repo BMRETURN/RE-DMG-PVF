@@ -1,0 +1,9 @@
+dataset=FC1
+source_file=FC1_Without_Ripples_Excel.xlsx
+raw_len=143861
+sampled_len=2310
+target_interval_hours=0.5
+gaussian_sigma=2.0
+raw_min=0.641000, raw_max=0.678000, raw_mean=0.659457
+sampled_min=0.643000, sampled_max=0.678000, sampled_mean=0.658799
+filtered_min=0.644069, filtered_max=0.677242, filtered_mean=0.658799

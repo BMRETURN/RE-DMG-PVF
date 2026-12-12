@@ -1,0 +1,9 @@
+dataset=FC2
+source_file=FC2_With_Ripples_Excel.xlsx
+raw_len=127370
+sampled_len=2041
+target_interval_hours=0.5
+gaussian_sigma=2.0
+raw_min=0.007000, raw_max=0.999000, raw_mean=0.621856
+sampled_min=0.064000, sampled_max=0.672579, sampled_mean=0.616985
+filtered_min=0.161159, filtered_max=0.671049, filtered_mean=0.616985
